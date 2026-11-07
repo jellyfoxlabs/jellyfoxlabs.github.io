@@ -13,6 +13,14 @@ navegador interno de TikTok o Instagram, avisa de que Google no reconoce la cuen
 
 ## Publicar
 
+Todo de una vez (crea el repo, sube, activa Pages y espera a que responda; se puede repetir):
+
+```
+powershell -ExecutionPolicy Bypass -File "C:ProyectosApps moviljellyfoxlabs-webpublicar.ps1"
+```
+
+A mano:
+
 1. Sergio crea en GitHub la organización gratuita **jellyfoxlabs** (github.com/account/organizations/new → Free).
 2. Repo público `jellyfoxlabs/jellyfoxlabs.github.io` con estos archivos, en la rama `main`.
 3. Settings → Pages → *Deploy from a branch* → `main` / raíz. En un par de minutos queda en https://jellyfoxlabs.github.io/.
