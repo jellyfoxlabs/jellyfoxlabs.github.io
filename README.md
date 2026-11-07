@@ -16,7 +16,7 @@ navegador interno de TikTok o Instagram, avisa de que Google no reconoce la cuen
 Todo de una vez (crea el repo, sube, activa Pages y espera a que responda; se puede repetir):
 
 ```
-powershell -ExecutionPolicy Bypass -File "C:ProyectosApps moviljellyfoxlabs-webpublicar.ps1"
+powershell -ExecutionPolicy Bypass -File "C:\Proyectos\Apps movil\jellyfoxlabs-web\publicar.ps1"
 ```
 
 A mano:
