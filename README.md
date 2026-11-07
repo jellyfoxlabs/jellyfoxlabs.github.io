@@ -6,6 +6,7 @@ Web estática del estudio, pensada para GitHub Pages en **https://jellyfoxlabs.g
 |---|---|
 | `/` | Portada del estudio: apps y redes |
 | `/prismonsters/` | **Únete a la beta**: los 2 pasos (grupo de Google y «Convertirse en tester») y el enlace a Play. Es el enlace de la bio de las redes |
+| `/upglish/` | Lo mismo para Upglish (grupo `upglish-testers`, paquete `com.c1path.app`) |
 | `/app-ads.txt` | Lo pide AdMob. Solo cuenta si esta web es la «web del desarrollador» en la ficha de Play |
 
 La página de la beta está en español y en inglés (según el idioma del móvil, con botón para cambiar). Si se abre desde el
