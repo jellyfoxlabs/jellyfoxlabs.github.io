@@ -143,6 +143,30 @@
       abrir.removeAttribute('href');
     }
   }
+  // ---- Medición (AUTOMATIZACION.md, plan 7) ----
+  // Origen de la visita: ?src=tiktok|ig|yt|reddit… (si no hay, «directo»).
+  var src = (new URLSearchParams(location.search).get('src') || '').replace(/[^a-z0-9_-]/gi, '').slice(0, 20).toLowerCase() || 'directo';
+  // Google Play: el origen va como referrer para verlo en Play Console (Adquisición).
+  document.querySelectorAll('a[href*="play.google.com/store/apps/details"]').forEach(function (a) {
+    a.href += '&referrer=' + encodeURIComponent('utm_source=' + src + '&utm_medium=social&utm_campaign=beta');
+  });
+  // Contador GoatCounter (sin cookies). Vacío = no se carga nada.
+  var GOATCOUNTER = '';  // p. ej. 'https://jellyfoxlabs.goatcounter.com/count'
+  if (GOATCOUNTER) {
+    window.goatcounter = { path: function (p) { return p + (src !== 'directo' ? '?src=' + src : ''); } };
+    var gc = document.createElement('script');
+    gc.async = true; gc.src = 'https://gc.zgo.at/count.js'; gc.setAttribute('data-goatcounter', GOATCOUNTER);
+    document.head.appendChild(gc);
+  }
+  // Toques en los 3 botones (evento clic-grupo / clic-tester / clic-play con su origen).
+  document.querySelectorAll('ol .btn').forEach(function (a, i) {
+    a.addEventListener('click', function () {
+      var nombre = ['clic-grupo', 'clic-tester', 'clic-play'][i];
+      if (window.goatcounter && window.goatcounter.count) {
+        window.goatcounter.count({ path: nombre + '-' + src, title: nombre + ' (' + src + ')', event: true });
+      }
+    });
+  });
   pintar();
 </script>
 </body>
