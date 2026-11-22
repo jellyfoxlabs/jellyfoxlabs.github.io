@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Upglish · Beta gratis para Android</title>
-<meta name="description" content="Inglés del B2 al C1: vocabulario, gramática, exámenes y tutor de voz. Únete gratis a la beta de Android en 2 pasos.">
-<meta property="og:title" content="Upglish · Beta gratis para Android">
-<meta property="og:description" content="Inglés del B2 al C1 para hispanohablantes. Únete a la beta en 2 pasos.">
+<title>Upglish · Gratis en Google Play</title>
+<meta name="description" content="Inglés del B2 al C1: vocabulario, gramática, exámenes y tutor de voz. Gratis en Google Play para Android.">
+<meta property="og:title" content="Upglish · Gratis en Google Play">
+<meta property="og:description" content="Inglés del B2 al C1: vocabulario, gramática, exámenes y tutor de voz. Gratis en Google Play para Android.">
 <meta property="og:image" content="https://jellyfoxlabs.github.io/img/upglish-destacada.jpg">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#0f172a">
@@ -33,21 +33,11 @@
   .aviso { display: none; background: #3b2a00; border: 1px solid var(--amarillo); color: #ffe7a8;
            border-radius: 14px; padding: 12px 14px; margin: 0 0 16px; font-size: 15px; }
   .aviso a { color: #fff; font-weight: 700; }
-  ol { list-style: none; padding: 0; margin: 0; counter-reset: paso; }
-  li { background: var(--card); border-radius: 18px; padding: 16px; margin: 0 0 12px; counter-increment: paso;
-       position: relative; padding-left: 64px; }
-  li::before { content: counter(paso); position: absolute; left: 16px; top: 16px; width: 34px; height: 34px;
-               border-radius: 10px; display: grid; place-items: center; font-weight: 800; color: #1a1033; }
-  li:nth-child(1)::before { background: var(--rosa); }
-  li:nth-child(2)::before { background: var(--amarillo); }
-  li:nth-child(3)::before { background: var(--verde); }
-  li h2 { font-size: 1.05rem; margin: 4px 0 4px; }
-  li p { margin: 0 0 12px; color: var(--mute); font-size: 15px; }
-  .btn { display: block; text-align: center; text-decoration: none; font-weight: 800; color: #1a1033;
-         border-radius: 14px; padding: 13px 16px; font-size: 16px; }
-  li:nth-child(1) .btn { background: var(--rosa); }
-  li:nth-child(2) .btn { background: var(--amarillo); }
-  li:nth-child(3) .btn { background: var(--verde); }
+  .play { display: flex; align-items: center; justify-content: center; gap: 10px; text-decoration: none;
+          background: var(--verde); color: #10251a; font-weight: 800; font-size: 18px; border-radius: 16px;
+          padding: 16px; margin: 4px 0 10px; box-shadow: 0 6px 20px #3ddc8440; }
+  .play svg { width: 24px; height: 24px; flex: none; }
+  .texto { color: var(--mute); font-size: 15px; text-align: center; margin: 0 0 6px; }
   .nota { font-size: 14px; color: var(--mute); background: var(--bg2); border-radius: 14px; padding: 12px 14px; }
   .capturas { display: flex; gap: 10px; overflow-x: auto; margin: 22px -16px 6px; padding: 0 16px 6px;
               scroll-snap-type: x mandatory; }
@@ -63,40 +53,18 @@
 <main>
   <img class="hero" src="../img/upglish-destacada.jpg" alt="Upglish">
 
-  <h1 data-es="Upglish: beta gratis para Android" data-en="Upglish: free Android beta">Upglish: beta gratis para Android</h1>
+  <h1 data-es="Upglish: gratis en Google Play" data-en="Upglish: free on Google Play">Upglish: gratis en Google Play</h1>
   <p class="sub" data-es="Inglés del B2 al C1 para hispanohablantes: vocabulario, gramática, listening, exámenes tipo Cambridge y tutor de voz con IA."
      data-en="English from B2 to C1 for Spanish speakers: vocabulary, grammar, listening, Cambridge-style exams and an AI voice tutor. The app is in Spanish.">Inglés del B2 al C1 para hispanohablantes: vocabulario, gramática, listening, exámenes tipo Cambridge y tutor de voz con IA.</p>
 
   <p class="aviso" id="aviso"
-     data-es="Estás en el navegador de una app (TikTok, Instagram…). Ahí Google no reconoce tu cuenta. <a id='abrir' href='#'>Abre esta página en Chrome</a> o pulsa ⋮ → «Abrir en el navegador»."
-     data-en="You're inside an app's browser (TikTok, Instagram…), where Google doesn't know your account. <a id='abrir' href='#'>Open this page in Chrome</a> or tap ⋮ → “Open in browser”."></p>
+     data-es="Si el botón no te abre Google Play, <a id='abrir' href='#'>abre esta página en Chrome</a> o pulsa ⋮ → «Abrir en el navegador»."
+     data-en="If the button doesn't open Google Play, <a id='abrir' href='#'>open this page in Chrome</a> or tap ⋮ → “Open in browser”."></p>
 
-  <ol>
-    <li>
-      <h2 data-es="Únete al grupo de testers" data-en="Join the testers group">Únete al grupo de testers</h2>
-      <p data-es="Pulsa «Unirse al grupo». Si pone «No tienes permiso», es normal: busca el botón de unirte."
-         data-en="Tap “Join group”. If it says you don't have permission, that's normal: look for the join button.">Pulsa «Unirse al grupo». Si pone «No tienes permiso», es normal: busca el botón de unirte.</p>
-      <a class="btn" href="https://groups.google.com/g/upglish-testers" target="_blank" rel="noopener"
-         data-es="Unirme al grupo" data-en="Join the group">Unirme al grupo</a>
-    </li>
-    <li>
-      <h2 data-es="Hazte tester" data-en="Become a tester">Hazte tester</h2>
-      <p data-es="Pulsa «Convertirse en tester». Si da error, espera un minuto tras unirte al grupo y vuelve a probar."
-         data-en="Tap “Become a tester”. If it fails, wait a minute after joining the group and try again.">Pulsa «Convertirse en tester». Si da error, espera un minuto tras unirte al grupo y vuelve a probar.</p>
-      <a class="btn" href="https://play.google.com/apps/testing/com.c1path.app" target="_blank" rel="noopener"
-         data-es="Hacerme tester" data-en="Become a tester">Hacerme tester</a>
-    </li>
-    <li>
-      <h2 data-es="Descárgalo de Google Play" data-en="Get it on Google Play">Descárgalo de Google Play</h2>
-      <p data-es="Instálala y practica unos minutos al día. Si te apetece, deja tu opinión en Play: nos ayuda muchísimo."
-         data-en="Install it and practise a few minutes a day. If you like, leave feedback on Play: it helps a lot.">Instálala y practica unos minutos al día. Si te apetece, deja tu opinión en Play: nos ayuda muchísimo.</p>
-      <a class="btn" href="https://play.google.com/store/apps/details?id=com.c1path.app" target="_blank" rel="noopener"
-         data-es="Abrir en Google Play" data-en="Open in Google Play">Abrir en Google Play</a>
-    </li>
-  </ol>
-
-  <p class="nota" data-es="Usa la <b>misma cuenta de Google</b> en los tres pasos y la del móvil donde vas a usar la app. Solo para Android."
-     data-en="Use the <b>same Google account</b> in all three steps, the one on the phone you'll use the app on. Android only.">Usa la <b>misma cuenta de Google</b> en los tres pasos y la del móvil donde vas a usar la app. Solo para Android.</p>
+  <a class="play" href="https://play.google.com/store/apps/details?id=com.c1path.app" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.6v18.8c0 .5.5.8 1 .6l15.6-9.3c.5-.3.5-1 0-1.3L5 2c-.5-.2-1 .1-1 .6z"/></svg><span
+     data-es="Descargar en Google Play" data-en="Get it on Google Play">Descargar en Google Play</span></a>
+  <p class="texto" data-es="Instálala y practica unos minutos al día. Si te gusta, deja tu opinión en Play: nos ayuda muchísimo. Solo para Android."
+     data-en="Install it and practise a few minutes a day. If you like it, leave a review on Play: it helps a lot. Android only.">Instálala y practica unos minutos al día. Si te gusta, deja tu opinión en Play: nos ayuda muchísimo. Solo para Android.</p>
 
   <div class="capturas">
     <img src="../img/upglish-1-hoy.jpg" alt="" loading="lazy">
@@ -123,7 +91,7 @@
       el.innerHTML = el.getAttribute('data-' + idioma);
     });
     document.getElementById('lang').textContent = idioma === 'es' ? 'English' : 'Español';
-    document.title = idioma === 'es' ? 'Upglish · Beta gratis para Android' : 'Upglish · Free Android beta';
+    document.title = idioma === 'es' ? 'Upglish · Gratis en Google Play' : 'Upglish · Free on Google Play';
     avisoNavegador();
   }
   document.getElementById('lang').onclick = function () {
@@ -131,7 +99,7 @@
     try { localStorage.setItem('idioma', idioma); } catch (e) {}
     pintar();
   };
-  // En el navegador interno de TikTok, Instagram o Facebook no hay sesión de Google: se avisa y se ofrece abrir Chrome.
+  // En el navegador interno de TikTok, Instagram o Facebook, por si no abre Google Play: se ofrece abrir Chrome.
   function avisoNavegador() {
     var ua = navigator.userAgent || '';
     var interno = /Instagram|FBAN|FBAV|musical_ly|BytedanceWebview|TikTok|; wv\)/i.test(ua);
@@ -148,9 +116,20 @@
   // Origen de la visita: ?src=tiktok|ig|yt|reddit… (si no hay, «directo»).
   var src = (new URLSearchParams(location.search).get('src') || '').replace(/[^a-z0-9_-]/gi, '').slice(0, 20).toLowerCase() || 'directo';
   // Google Play: el origen va como referrer para verlo en Play Console (Adquisición).
-  document.querySelectorAll('a[href*="play.google.com/store/apps/details"]').forEach(function (a) {
-    a.href += '&referrer=' + encodeURIComponent('utm_source=' + src + '&utm_medium=social&utm_campaign=beta');
-  });
+  var ref = encodeURIComponent('utm_source=' + src + '&utm_medium=social&utm_campaign=web');
+  var boton = document.querySelector('a.play');
+  boton.href += '&referrer=' + ref;
+  // En Android se abre directamente la app de Google Play (también desde TikTok o Instagram);
+  // si a los 1,5 s seguimos aquí, se abre la web de Play.
+  if (/Android/i.test(navigator.userAgent || '')) {
+    boton.addEventListener('click', function (e) {
+      e.preventDefault();
+      var web = boton.href;
+      var t = setTimeout(function () { if (!document.hidden) location.href = web; }, 1500);
+      document.addEventListener('visibilitychange', function () { if (document.hidden) clearTimeout(t); });
+      location.href = 'market://details?id=com.c1path.app&referrer=' + ref;
+    });
+  }
   // Contador GoatCounter (sin cookies). Vacío = no se carga nada.
   var GOATCOUNTER = '';  // p. ej. 'https://jellyfoxlabs.goatcounter.com/count'
   if (GOATCOUNTER) {
@@ -159,14 +138,11 @@
     gc.async = true; gc.src = 'https://gc.zgo.at/count.js'; gc.setAttribute('data-goatcounter', GOATCOUNTER);
     document.head.appendChild(gc);
   }
-  // Toques en los 3 botones (evento clic-grupo / clic-tester / clic-play con su origen).
-  document.querySelectorAll('ol .btn').forEach(function (a, i) {
-    a.addEventListener('click', function () {
-      var nombre = ['clic-grupo', 'clic-tester', 'clic-play'][i];
-      if (window.goatcounter && window.goatcounter.count) {
-        window.goatcounter.count({ path: nombre + '-' + src, title: nombre + ' (' + src + ')', event: true });
-      }
-    });
+  // Toques en el botón de Google Play (evento clic-play con su origen).
+  boton.addEventListener('click', function () {
+    if (window.goatcounter && window.goatcounter.count) {
+      window.goatcounter.count({ path: 'clic-play-' + src, title: 'clic-play (' + src + ')', event: true });
+    }
   });
   pintar();
 </script>
