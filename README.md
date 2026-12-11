@@ -7,6 +7,7 @@ Web estática del estudio, pensada para GitHub Pages en **https://jellyfoxlabs.g
 | `/` | Portada del estudio: apps y redes |
 | `/prismonsters/` | Ficha corta con el botón de Google Play (ya en producción, sin pasos de tester). Es el enlace de la bio de las redes |
 | `/upglish/` | Lo mismo para Upglish (paquete `com.c1path.app`) |
+| `/mahjong-privacy/` | Política de privacidad de Mahjong Lantern / Farolillo (copia de `Apps movil/mahjong/privacy/index.html`). Aún no sale en la portada: el juego no está en Play |
 | `/app-ads.txt` | Lo pide AdMob. Solo cuenta si esta web es la «web del desarrollador» en la ficha de Play |
 
 Cada página está en español y en inglés (según el idioma del móvil, con botón para cambiar). En Android el botón abre
